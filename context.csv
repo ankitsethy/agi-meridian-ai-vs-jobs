@@ -1,0 +1,4 @@
+id,figure,earlier_figure,unit,data_month,earlier_data_month,what,publisher,source_url
+young-workers-gap,19,15,percent,2026-06,2025-07,"Employment of workers aged 22-25 in highly AI-exposed occupations compared with similarly aged workers in less-exposed occupations: how far below, as published (descriptive, not a causal estimate)",Stanford Digital Economy Lab,https://digitaleconomy.stanford.edu/news/canariesaug26/
+anthropic-junior-hires,9,27,percent,2026-08,,"Share of junior technical hires at Anthropic, from the earlier figure to the later one (the publisher prints no period for the earlier figure)",Anthropic,https://www.anthropic.com/research/employment-at-anthropic
+anthropic-agent-hours,6,,AI agent hours per human hour,2026-08,,Interactive AI agent hours compared with employees' hours at Anthropic,Anthropic,https://www.anthropic.com/research/employment-at-anthropic
